@@ -1,0 +1,8 @@
+requests
+fuzzywuzzy[speedup]
+python-levenshtein
+pygame
+mutagen
+click
+rich
+tabulate
